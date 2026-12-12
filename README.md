@@ -2,7 +2,7 @@
 
 A sandbox for dependable integration with simulated core banking systems.
 
-> **Status: local prototype.** This is a fictional, in-memory single-database transaction simulation. It does not connect to a bank or transfer real funds.
+> **Status: live prototype.** Try the [CoreBank Nexus demo](https://corebank-nexus.vercel.app/). This is a fictional, in-memory single-database transaction simulation. It does not connect to a bank or transfer real funds.
 
 ## First milestone
 
@@ -10,7 +10,7 @@ Run `python app.py` with Python 3.10 or newer, then open http://127.0.0.1:8005. 
 
 ## Progress and evidence
 
-The replay injects a failure after a debit, demonstrates database rollback, retries successfully, repeats the same idempotency key, and checks the ledger and balances. Amounts use integer minor units. This is an isolated SQLite transaction, not a distributed saga. There are no SOAP, gRPC, Kafka, MuleSoft, authentication, persistent database, production controls, independent security review, or benchmarks. The demo uses fictional data only.
+The replay injects a failure after a debit, demonstrates database rollback, retries successfully, repeats the same idempotency key, and checks the ledger and balances. Amounts use integer minor units. The public page and replay were checked on 13 December 2026. This is an isolated SQLite transaction, not a distributed saga. There are no SOAP, gRPC, Kafka, MuleSoft, authentication, persistent database, production controls, independent security review, or benchmarks. The demo uses fictional data only.
 
 <!-- ecosystem-links:start -->
 ## Explore the ecosystem
