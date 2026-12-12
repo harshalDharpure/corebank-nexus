@@ -2,15 +2,15 @@
 
 A sandbox for dependable integration with simulated core banking systems.
 
-> **Status: planned.** This repository is a starting point. It does not yet contain a working application, model, tests, or a live deployment.
+> **Status: local prototype.** This is a fictional, in-memory single-database transaction simulation. It does not connect to a bank or transfer real funds.
 
 ## First milestone
 
-Implement service contracts, idempotent operations, recovery, and reconciliation.
+Run `python app.py` with Python 3.10 or newer, then open http://127.0.0.1:8005. Run `python -m unittest -v` for tests. The public handler only runs a predefined fictional replay; no real transactions are accepted.
 
 ## Progress and evidence
 
-Implementation and verification results will be added as work is completed. There are no measured benchmarks or public demo URLs to report yet.
+The replay injects a failure after a debit, demonstrates database rollback, retries successfully, repeats the same idempotency key, and checks the ledger and balances. Amounts use integer minor units. This is an isolated SQLite transaction, not a distributed saga. There are no SOAP, gRPC, Kafka, MuleSoft, authentication, persistent database, production controls, independent security review, or benchmarks. The demo uses fictional data only.
 
 <!-- ecosystem-links:start -->
 ## Explore the ecosystem
